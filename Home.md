@@ -8,3 +8,15 @@ ECCO is a user interface known as the Clustering Toolbox that allows for end-to-
 
 ## License
 - The Clustering Toolbox (i.e., ECCO) is licensed under a BSL 2 License through Montana State University. See the License file for more information. 
+
+## Changelog
+- v1.0.0 (released 2/14/24)
+
+
+## Contributing
+
+I am excited about the potential for collaboration. Please reach out to Brady Hislop to ask about contributing _hislopbrady@gmail.com_. 
+
+## Versioning
+
+I will do my best to stick to Semantic Versioning Guidelines. Releases will be numbered as seen in [semver.org](https://semver.org/).
