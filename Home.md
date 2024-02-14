@@ -14,7 +14,7 @@ ECCO is a user interface known as the Clustering Toolbox that allows for end-to-
 
 ## Contributing
 
-I am excited about the potential for collaboration. Please reach out to Brady Hislop to ask about contributing _hislopbrady@gmail.com_. 
+I am excited about the potential for collaboration. Please reach out to Brady Hislop to ask about contributing hislopbrady@gmail.com.
 
 ## Versioning
 
