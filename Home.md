@@ -12,7 +12,6 @@ ECCO is a user interface known as the Clustering Toolbox that allows for end-to-
 ## Changelog
 - v1.0.0 (released 2/14/24)
 
-
 ## Contributing
 
 I am excited about the potential for collaboration. Please reach out to Brady Hislop to ask about contributing _hislopbrady@gmail.com_. 
@@ -20,3 +19,7 @@ I am excited about the potential for collaboration. Please reach out to Brady Hi
 ## Versioning
 
 I will do my best to stick to Semantic Versioning Guidelines. Releases will be numbered as seen in [semver.org](https://semver.org/).
+
+## Author
+- Email: hislopbrady@gmail.com
+- Github: https://github.com/hisl6802
