@@ -5,5 +5,6 @@ Clustering solutions often vary depending on the applied assumptions, therefore,
 ### External Metrics
 
 #### Rand-Index
+$\sum_{i=1}^{10} t_i$
 
 $MI(U,V) = \sum_{i=1} \sum_{j=1} \frac{\lvert U_i \cap V_i \rvert}{N} log\frac{N \lvert U_i \cap V_i \rvert}{\lvert U_i\rvert \lvert V_i \rvert}$
