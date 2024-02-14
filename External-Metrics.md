@@ -7,4 +7,4 @@ Clustering solutions often vary depending on the applied assumptions, therefore,
 #### Rand-Index
 ^{\lvert U \rvert}
 ^{\lvert V \rvert}^2
-$MI(U,V) = \sum_{i=1}^2 \sum_{j=1} \frac{\lvert U_i \cap V_i \rvert}{N} log\frac{N \lvert U_i \cap V_i \rvert}{\lvert U_i\rvert \lvert V_i \rvert}$
+$MI(U,V) = \sum^2_{i=1}^2 \sum_{j=1} \frac{\lvert U_i \cap V_i \rvert}{N} log\frac{N \lvert U_i \cap V_i \rvert}{\lvert U_i\rvert \lvert V_i \rvert}$
