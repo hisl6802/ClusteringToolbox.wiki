@@ -18,7 +18,7 @@ I am excited about the potential for collaboration. Please reach out to Brady Hi
 
 ## Versioning
 
-I will do my best to stick to Semantic Versioning Guidelines. Releases will be numbered as seen in [semver.org](https://semver.org/).
+I will do my best to stick to Semantic Versioning Guidelines. Releases will be numbered as outlined in [semver.org](https://semver.org/).
 
 ## Author
 - Email: hislopbrady@gmail.com
