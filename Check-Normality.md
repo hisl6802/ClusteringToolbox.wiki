@@ -4,8 +4,8 @@ A common practice when performing metabolomics analysis is to log-transform (bas
 
 #### Transformations Options
 - Log-10 transformation
-- square-root transformation
-- cube-root transformation
+- Square-root transformation
+- Cube-root transformation
 
 #### Data Scaling Options
 - Mean Centering
