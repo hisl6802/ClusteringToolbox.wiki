@@ -13,10 +13,4 @@ A common practice when performing metabolomics analysis is to log-transform (bas
 - Pareto Scaling
 - Range Scaling
 
-
-
-
-
-
-
-However, when clustering the user is often interested in normalizing the data to a consistent scale without 
+We acknowledge that additional transformation and scaling options are available and will continue to add. 
