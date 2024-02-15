@@ -16,8 +16,8 @@ $$MI(U,V) = \sum_{i=1}^{\lvert U \rvert} \sum_{j=1}^{\lvert V \rvert} \frac{\lve
 - Adjusts the mutual information score for random chance ([docs](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.adjusted_mutual_info_score.html#sklearn.metrics.adjusted_mutual_info_score)).
 
 
-#### Rand-Index
+#### Rand-Index ([docs](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.rand_score.html#sklearn.metrics.rand_score))
 $$RI(Y,Y') = \frac{ [\binom{N}{2} - [\frac{1}{2}({\sum_i(\sum_j n_{ij})^2  + \sum_j(\sum_i n_{ij})^2  - \sum \sum n_{ij}^2)}]}{\binom{N}{2}}$$
 
-#### Adjusted Rand-Index
+#### Adjusted Rand-Index ([docs](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.adjusted_rand_score.html#sklearn.metrics.adjusted_rand_score))
 - Adjusts the function directly above for random chance. 
