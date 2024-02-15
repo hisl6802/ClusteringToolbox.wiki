@@ -1,1 +1,3 @@
-# Working on it. 
+### Data Integrity Check
+
+Should you do any analysis in R especially with a row of data containing multiple of the same value you will end up with double decimals that are not interpreted in this code. Data integrity aims to address this challenge by removing double decimals from the first column of the submitted data sheet. Thus, if you get data from R and have a column or row with double decimals, place that column/row in the first column and data integrity will remove extra decimal.  
