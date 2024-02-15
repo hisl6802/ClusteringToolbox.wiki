@@ -4,6 +4,10 @@ Clustering solutions often vary depending on the applied assumptions, therefore,
 
 ### External Metrics
 
-#### Rand-Index
+#### Mutual Information Score (not available) 
 
 $$MI(U,V) = \sum_{i=1}^{\lvert U \rvert} \sum_{j=1}^{\lvert V \rvert} \frac{\lvert U_i \cap V_i \rvert}{N} log\frac{N \lvert U_i \cap V_i \rvert}{\lvert U_i\rvert \lvert V_i \rvert}$$
+
+
+#### Normalized Mutual Information Score
+- Normalizing the score above based upon the 'arithmetic' mean []()
