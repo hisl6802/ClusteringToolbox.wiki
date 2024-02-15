@@ -12,9 +12,9 @@ After submitting raw mass spectrometry files to XCMS for peak detection, researc
 |69.99    | $I_{41}$  | $I_{42}$     |  $I_{43}$ |$I_{44}$      |$I_{45}$   |  $I_{46}$   |  $I_{47}$ | 9.33  |
 
 #### Example Age Univariate File
-|         |mz         | M1        |  M2          |  M3       |  M4          |   
+|         |           | M1        |  M2          |  M3       |  M4          |   
 | ---     | ---       | ---       | ---          | ---       | ---          |  
-|         |           |60.04      |61.04         |62.04      |69.99         |
+|         |mz         |60.04      |61.04         |62.04      |69.99         |
 |S1       |Aging      |$I_{11}$   |$I_{21}$      |$I_{31}$   |$I_{41}$      |
 |S2       |Aging      |$I_{12}$   |$I_{22}$      |$I_{32}$   |$I_{42}$      |
 |S3       |Aging      |$I_{13}$   |$I_{23}$      |$I_{33}$   |$I_{43}$      |
