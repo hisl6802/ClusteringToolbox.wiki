@@ -1,1 +1,33 @@
-# Work in progress
+### Metaboanalyst Bot 
+
+In untargeted metabolomics research MetaboAnalyst is a tool that is commonly used. When using MetaboAnalyst researchers often utilize the same pre-processing steps, filtering, etc. Thus, the Metaboanalyst bot here aims to streamline analysis by allowing users to submit a directory of univariate or multi-variate input files that are automatically run through the MetaboAnalyst interface. 
+
+### Note: Prior to starting bot make sure to remove any Download.zip files in your Downloads folder. 
+
+### Current default settings
+#### Filtering
+- Standard Deviation (10%)
+
+#### Transformation and Scaling
+- Log-base 10 
+- Auto-scaling
+
+#### Analyses considered for univariate
+- Fold Change Analysis
+- T-tests
+- Volcano plot
+- PCA
+- PLS-DA
+- Dendrogram
+- Heatmaps
+
+#### Analyses considered for multivariate
+- ANOVA (one-way)
+- PCA
+- PLS-DA
+- Dendrogram
+- Heatmaps
+
+
+### Downloading and saving
+The bot will download and the analyses performed, upon downloading the bot will rename the folder and save the directory select upon starting the UI. 
