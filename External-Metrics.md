@@ -10,4 +10,7 @@ $$MI(U,V) = \sum_{i=1}^{\lvert U \rvert} \sum_{j=1}^{\lvert V \rvert} \frac{\lve
 
 
 #### Normalized Mutual Information Score
-- Normalizing the score above based upon the 'arithmetic' mean []()
+- Normalizing the score above based upon the 'arithmetic' mean ([docs](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.normalized_mutual_info_score.html)).
+
+#### Adjusted Mutual Information Score
+- Adjusts the mutual information score for random chance[]()
