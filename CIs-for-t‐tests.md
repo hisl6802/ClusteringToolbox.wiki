@@ -1,1 +1,1 @@
-# Work in progress
+### Confidence Intervals for t-tests
