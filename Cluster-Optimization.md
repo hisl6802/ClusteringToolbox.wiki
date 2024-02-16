@@ -24,11 +24,29 @@ $$SI_h = \frac{1}{\lvert C_H \rvert} \sum_{i=1}^{\lvert C_H \rvert} \frac{b_i^h 
 
 $$ a_i^h = \frac{1}{\lvert C_H \rvert -1} \sum_{l=1,l \neq i}^{\lvert C_H \rvert} d(x_i^h,x_l^h)$$
 
+$$ b_i^h = min_{j \in (1,..k);j\neq h} \frac{1}{\lvert C_j \rvert} \sum_{l=1}^{ \lvert C_j \rvert} d(x_i^h,x_l^h)$$
+
 #### Davies-Bouldin Index ([docs](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.davies_bouldin_score.html#sklearn.metrics.davies_bouldin_score))
 
-$$Maths$$
+$$DBI(k) = \frac{1}{k} \sum_{h=1}^k F_{C_H}$$
+
+$$F_{C_H} = max_{C_j \neq C_h} F_{C_HC_j}$$
+
+$$F_{C_HC_j} = \frac{f_1(C_h) + f_1(C_j)}{f_2(C_h,C_j)}$$
+
+where, $f_1$ is the average distance between points and centroid and $f_2$ is the distance between centroids.
 
 #### Calinski-Harabasz (Pseudo F-statistic) ([docs](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.calinski_harabasz_score.html#sklearn.metrics.calinski_harabasz_score))
 
-$$Maths$$
+$$ CH(k) = \frac{Inter-cluster\ separation}{Intra-cluster\ separation}$$
+
+
+$$
+Inter-cluster\ separation = (\sum_{i=1}^{K} \lvert C_i \rvert d(v_i,v)^2)/ (K-1)
+$$
+
+$$
+Intra-cluster\ separation = (\sum_{i=1}^{K} \sum_{x \in C_i} d(\mathbf{x},v_i)^2)/ (n-K)
+$$
+
 
