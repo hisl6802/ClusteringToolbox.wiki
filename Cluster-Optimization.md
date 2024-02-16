@@ -20,7 +20,7 @@ A key aspect of correctly applying a clustering algorithm is the selection of th
 $$SI(k) = \frac{1}{k} \sum_{h=1}^k SI_h$$
 
 where, 
-$$SI_h = \frac{1}{\lvert C_H \rvert} \sum_{i=1}^{\lvert C_H \rvert}$$
+$$SI_h = \frac{1}{\lvert C_H \rvert} \sum_{i=1}^{\lvert C_H \rvert} \bigl$$
 
 #### Davies-Bouldin Index ([docs](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.davies_bouldin_score.html#sklearn.metrics.davies_bouldin_score))
 
