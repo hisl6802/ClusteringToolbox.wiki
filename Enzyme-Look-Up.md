@@ -28,7 +28,7 @@ After pathway analysis it is often interesting to understand the associated enzy
 
 
 
-
+### Note: When you have more than 1 sheet (i.e., output from peaks-to-pathways) you will get multiple sheets with different output tables
 
 
 
