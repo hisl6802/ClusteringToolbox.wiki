@@ -26,6 +26,16 @@ The major bottleneck in untargeted metabolomics analysis is the identification o
 | Fructose and mannose metabolism | 18 | 3 | 1 | 0.22465 | 0.29586 | 1 | 1 | 15 | 0.15 | P3 | C02985 |
 
 
+#### Input for 3
+| Query.Mass | 
+| ---        |   
+| 550.27536  |
+| 549.24865  | 
+| 552.90619  |
+| 259.11356  |
+| 260.116601 |
+| 260.116608 |
+
 
 
 
