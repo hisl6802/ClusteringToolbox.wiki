@@ -2,7 +2,7 @@
 
 A common analysis in the June Lab @ Montana State University is a medians clustering analysis. To generate the appropriate input this function takes a set of raw metabolomics data with group labels and calculates the medians of each group. 
 
-#### Input Table
+#### Input excel sheet
 | mz   | S1        |  S2       |  S3       |  S4       |  S5       |  S6       |  S7       | rtmed |
 | ---  | ---       | ---       | ---       | ---       | ---       | ---       | ---       | ---   |
 |      | G1        | G1        | G1        | G1        | G2        | G2        | G2        |       |
