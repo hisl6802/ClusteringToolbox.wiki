@@ -3,4 +3,6 @@ This functionality aims to further streamline metabolomics analysis by allowing 
 
 #### Note: Analysis in the June Lab has suggested that the use of retention severely impacts pathway identification. 
 
-#### Input files: Original Data and Folder of clusters or dysregulated metabolite files
+#### Input files: Original Data and Folder of clusters files
+
+
