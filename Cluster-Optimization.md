@@ -2,7 +2,7 @@
 A key aspect of correctly applying a clustering algorithm is the selection of the number of clusters to analyze. This functionality allows the user to create a set mono-clustering solutions (2-N clusters) for a single agglomerative hierarchical clustering algorithm, and finds the optimal number. The available optimization algorithms can be found below.  
 
 
-#### Input file 1: Original Data
+#### Example Input
 | mz   | S1        | S2        | S3        | S4        | S5        | S6        | S7        | rtmed |
 | ---  | ---       | ---       | ---       | ---       | ---       | ---       | ---       | ---   |
 |      | G1        | G1        | G1        | G1        | G2        | G2        | G2        |       |
