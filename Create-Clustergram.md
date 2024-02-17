@@ -1,4 +1,4 @@
-#### Creating a clustergram
+### Creating a clustergram
 Clustering can provide critical insights into the metabolites or more generally data objects that consistently co-cluster or are strongly associated. This functionality aims to provide publication quality visuals for the wanted agglomerative hierarchical clustering routine. 
 
 #### Input excel sheet
