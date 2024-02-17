@@ -16,5 +16,7 @@
 - Dunn
 - PBM
 
+#### Typically, 100 clusters will be considered unless data has less than 200 objects.
+
 #### Output
 Plot of the optimization scores for selected optimization routine. 
