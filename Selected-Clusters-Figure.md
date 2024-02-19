@@ -11,8 +11,9 @@ When selecting clusters from a clustergram (also known as clustermap) it is impo
 
 #### Input clusters file
 Date
-# of data objects in cluster 1
-# of data objects in cluster 2
+
+\# of data objects in cluster 1
+\# of data objects in cluster 2
 ...
 
 #### Output
