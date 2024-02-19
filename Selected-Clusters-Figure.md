@@ -13,6 +13,7 @@ When selecting clusters from a clustergram (also known as clustermap) it is impo
 Date
 
 \# of data objects in cluster 1
+
 \# of data objects in cluster 2
 ...
 
