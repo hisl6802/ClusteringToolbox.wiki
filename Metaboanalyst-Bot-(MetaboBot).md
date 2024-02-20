@@ -4,13 +4,35 @@ In untargeted metabolomics research MetaboAnalyst is a tool that is commonly use
 
 ### Note: Prior to starting bot make sure to remove any Download.zip files in your Downloads folder. 
 
-### Current default settings
-#### Filtering
-- Standard Deviation (10%)
+#### Filtering Options
+- Standard Deviation (40%)
+- Interquartile range (IQR) - (40%) 
+- Median Absolute Deviation (MAD) - (40%)
+- Relative Standard Deviation (RSD =SD/mean) - (40%)
+- Non-parametric relative standard deviation (MAD/median) - (40%)
 
-#### Transformation and Scaling
-- Log-base 10 
-- Auto-scaling
+#### Sample Normalization options
+- None
+- Normalization by sum
+- Normalization by median
+- Quantile Normalization
+
+#### Data Transformation options
+- None
+- Log-base 10
+- Square root transformation
+- Cube root transformation
+
+#### Data Scaling options
+- None
+- Mean centering
+- Auto scaling
+- Pareto Scaling 
+- Range Scaling
+
+#### Analysis options
+- Uni (i.e., univariate)
+- Multi (i.e., multivariate)
 
 #### Analyses considered for univariate
 - Fold Change Analysis
