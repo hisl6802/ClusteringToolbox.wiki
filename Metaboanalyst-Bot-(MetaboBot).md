@@ -4,6 +4,8 @@ In untargeted metabolomics research MetaboAnalyst is a tool that is commonly use
 
 ### Note: Prior to starting bot make sure to remove any Download.zip files in your Downloads folder. 
 
+### Note: This release is stable as of 2/20/24, and for MetaboAnalyst 6.0 online version. Updates to website may impact bot, we will keep up to date as best as possible. 
+
 #### Filtering Options
 - Standard Deviation (40%)
 - Interquartile range (IQR) - (40%) 
