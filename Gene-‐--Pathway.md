@@ -11,7 +11,7 @@ The pathways associated with a set of genes can provide insights into the partic
 
 
 
-#### Input data sheet
+#### Output data sheet
 | Gene | Log2FC | FDR      | P1             |  P2             | P3             | P4             | P5             | P6             | P7             | P8             | P9             | P10             |
 | ---- | ------ | ---      | -------------- | --------------- | -------------- | -------------- | -------------- | -------------- | --------- | -------------- | -------------- | --------------- |
 | Mif  | -2.67  | 3.38e-15 | mmu00350  Tyrosine metabolism            |  mmu00360  Phenylalanine metabolism             | mmu01100  Metabolic pathways             |              |              |              |              |             |             |             |
