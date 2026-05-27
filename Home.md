@@ -7,14 +7,14 @@ Welcome to the ClusteringToolbox wiki!
 ECCO is a user interface known as the Clustering Toolbox that allows for end-to-end clustering analyses, created, developed, and maintained by [Brady Hislop](https://www.linkedin.com/in/brady-hislop/). Stay tuned for additional updates and additions to the user interface by following this code. 
 
 ## License
-- The Clustering Toolbox (i.e., ECCO) is licensed under a BSL 2 License through Montana State University. See the license file for more information. 
+- ECCO is licensed under a BSL 2 License through Montana State University. See the license file for more information. 
 
 ## Changelog
 - v1.0.0 (released 5/27/26)
 
 ## Contributing
 
-I am excited about the potential for collaboration. Please reach out to Brady Hislop to ask about contributing hislopbrady@gmail.com.
+I am excited about the potential for collaboration. Please reach out to Brady Hislop to ask about contributing bhislop@stanford.edu
 
 ## Versioning
 
